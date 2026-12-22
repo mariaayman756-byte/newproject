@@ -14,3 +14,4 @@ int main()
   cout<<"Black Friday total: "<<add(2,3)<<endl;
   return 0;
 }// urgent fix
+//from the copy
