@@ -9,5 +9,6 @@ int add(int a ,int b)
 int main()
 {
   cout<<"hello world"<<endl;
+  cout<<"a note:<<endl;
   return 0;
 }
