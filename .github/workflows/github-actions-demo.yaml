@@ -1,0 +1,10 @@
+name: GitHub Actions Demo
+on: [push]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: echo "Triggered by a push"
+      - run: ls
