@@ -9,7 +9,7 @@ int add(int a ,int b)
 
 int main()
 {
-  cout<<"hello from the new feature "<<endl;
+  cout<<"hello from the new feature and teammate"<<endl;
   cout<<"a note"<<endl;
   cout<<"Black Friday total: "<<add(2,3)<<endl;
   return 0;
