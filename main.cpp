@@ -11,5 +11,6 @@ int main()
 {
   cout<<"hello from main"<<endl;
   cout<<"a note:<<endl;
+  cout<<"Total: "<<add(2,3)<<endl;
   return 0;
 }
