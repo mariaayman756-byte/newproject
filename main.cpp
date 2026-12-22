@@ -1,4 +1,4 @@
-//math feature v
+// math feature v2
 #include <iostream>
 using namespace std;
 
@@ -9,8 +9,8 @@ int add(int a ,int b)
 
 int main()
 {
-  cout<<"hello from main"<<endl;
-  cout<<"a note:<<endl;
-  cout<<"Total: "<<add(2,3)<<endl;
+  cout<<"hello from main and discount"<<endl;
+  cout<<"a note"<<endl;
+  cout<<"Black Friday total: "<<add(2,3)<<endl;
   return 0;
 }
