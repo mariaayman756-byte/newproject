@@ -1,0 +1,10 @@
+name: Tests
+on: [pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: g++ main.cpp -o app
+      - run: ./app
